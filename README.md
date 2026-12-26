@@ -1,7 +1,7 @@
 # My--profile
 Hi there! 👋 I'm Vaishika Reddy
 
-🎓 First-year BTech student at REVA University
+🎓 BTech student at REVA University
 💻 Branch: Computer Science and Information Technology (CSIT)
 
 👩‍💻 About Me
